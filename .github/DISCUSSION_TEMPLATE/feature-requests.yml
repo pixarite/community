@@ -1,0 +1,76 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest one improvement per discussion. If someone has already suggested it,
+        upvote their post and add your use case in a reply.
+  - type: dropdown
+    id: platforms
+    attributes:
+      label: Which platforms would benefit?
+      multiple: true
+      options:
+        - Android
+        - iOS
+        - iPadOS
+        - Windows
+        - macOS
+        - Linux
+        - Web
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Product area
+      options:
+        - Drawing tools
+        - Selection and transformations
+        - Layers
+        - Animation and timeline
+        - Colors and palettes
+        - Canvas and navigation
+        - Project files
+        - Import and export
+        - Interface and accessibility
+        - Performance
+        - Artworks
+        - Account
+        - Billing
+        - Website
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How would you like Pixarite to work?
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Current workaround
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Example workflow
+      description: Walk us through a project where this would help.
+  - type: textarea
+    id: examples
+    attributes:
+      label: Mockups or references
+      description: Only share material you have permission to publish.
+  - type: checkboxes
+    id: search
+    attributes:
+      label: Before posting
+      options:
+        - label: I searched existing requests for this idea.
+          required: true

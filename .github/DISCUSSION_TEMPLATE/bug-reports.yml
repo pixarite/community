@@ -1,0 +1,105 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Remove personal data and private artwork.
+        Send security, account and payment concerns to support@pixarite.com.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - iOS
+        - iPadOS
+        - Windows
+        - macOS
+        - Linux
+        - Web
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Pixarite version
+      description: For the website, enter your browser and version.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system version
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device or hardware
+      description: Include your tablet, stylus or GPU if relevant.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Product area
+      options:
+        - Drawing tools
+        - Selection and transformations
+        - Layers
+        - Animation and timeline
+        - Colors and palettes
+        - Canvas and navigation
+        - Project files
+        - Import and export
+        - Interface and accessibility
+        - Performance
+        - Artworks
+        - Account
+        - Billing
+        - Website
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Include any error message after removing private details.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with a new project if possible. For intermittent problems, describe what you did just before the problem appeared.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Always
+        - Sometimes
+        - Once
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or recordings
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional information
+  - type: checkboxes
+    id: search
+    attributes:
+      label: Before posting
+      options:
+        - label: I searched existing bug reports for this problem.
+          required: true
